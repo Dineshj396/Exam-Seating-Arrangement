@@ -1,0 +1,41 @@
+/* App.css */
+
+/* Style for the app */
+.App {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Style for the login container */
+.login-container {
+    width: 300px;
+    margin: 100px auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+}
+
+/* Style for form inputs */
+.login-container input {
+    margin: 10px 0;
+    padding: 10px;
+    font-size: 16px;
+    width: 100%;
+}
+
+/* Style for the login button */
+.login-container button {
+    padding: 10px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    width: 100%;
+}
+
+.login-container button:hover {
+    background-color: #45a049;
+}
